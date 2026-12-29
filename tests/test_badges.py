@@ -65,10 +65,10 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('href="#badge-monthly-2024-12"', dec)
         self.assertIn('href="#badge-annual-2024-050-days"', dec)
         jan = render(self.badges, date(2025, 1, 1), self.root)
-        current, archive = jan[Path("README.md")].split("## Archive")
+        current, archive = jan[Path("README.md")].split('<a name="archive"></a>')
         self.assertIn("January 2025", current)
         self.assertIn("Help add this month’s artwork", current)
-        self.assertIn("## Lifetime milestones", current)
+        self.assertIn('<a name="lifetime-milestones"></a>Lifetime milestones', current)
         self.assertIn("0365-days.png", current)
         for filename in ("2024-12.png", "2024-050-days.png"):
             self.assertNotIn(filename, current)
@@ -79,15 +79,26 @@ class CatalogTests(unittest.TestCase):
     def test_directory_has_one_row_per_badge_and_only_available_shortcuts(self):
         for when in (date(2024, 2, 29), self.epoch, date(2025, 1, 1)):
             page = render(self.badges, when, self.root)[Path("README.md")]
-            rows = re.findall(r'^\| <a name="([^"]+)"></a>(.+)$', page, re.MULTILINE)
+            self.assertEqual(page.count("<table>"), 1)
+            self.assertEqual(page.count("</table>"), 1)
+            table = page.split("<table>")[1].split("</table>")[0]
+            self.assertEqual(
+                re.findall(r'<th align="\w+">([^<]+)</th>', table),
+                ["Badge", "Name", "How to earn", "Status"],
+            )
+            self.assertIn('<th colspan="4" align="left"><a name="current-challenges">', table)
+            self.assertNotIn("\n\n", table)
+            rows = re.findall(r'<tr><td align="center"><a name="([^"]+)"></a>(.+?)</tr>', table)
             self.assertEqual(len(rows), len(self.badges))
+            for _, row in rows:
+                self.assertEqual(row.count("</td>"), 4)
             shortcuts = re.findall(r'<a href="#([^"]+)"><img [^>]*src="([^"]+)"', page)
-            self.assertEqual([a for a, _ in shortcuts], [a for a, row in rows if "✅ Available" in row])
+            self.assertEqual([a for a, _ in shortcuts], [a for a, row in rows if "✅&nbsp;Available" in row])
             for anchor, image in shortcuts:
                 self.assertIn(f'src="{image}"', dict(rows)[anchor])
-            self.assertIn("**50 distinct days** in 2024", page)
-            self.assertIn("**365 distinct days** across all years", page)
-            self.assertIn("**December 2024**", page)
+            self.assertIn("<strong>50 distinct days</strong> in 2024", table)
+            self.assertIn("<strong>365 distinct days</strong> across all years", table)
+            self.assertIn("<strong>December 2024</strong>", table)
 
     def test_broken_jump_links_fail_validation(self):
         pages = render(self.badges, self.epoch, self.root)
@@ -183,7 +194,7 @@ class CatalogTests(unittest.TestCase):
         pages = render(badges, date(2025, 1, 1), self.root)
         self.assertIn('href="#badge-monthly-2025-01"', pages[Path("README.md")])
         self.assertIn("2025-01.gif", pages[Path("badges/monthly/2025/README.md")])
-        self.assertIn("## Lifetime milestones", pages[Path("README.md")])
+        self.assertIn('<a name="lifetime-milestones"></a>Lifetime milestones', pages[Path("README.md")])
         self.assertIn("../2025/README.md", pages[Path("badges/monthly/2024/README.md")])
         with self.assertRaisesRegex(ValueError, "Duplicate ID"):
             self.import_files(*args)
