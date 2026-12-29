@@ -152,10 +152,9 @@ def directory_table(sections, when, root):
         '<th align="left">How to earn</th><th align="left">Status</th></tr></thead>',
         "<tbody>",
     ]
-    for index, (heading, badges, note) in enumerate(sections):
-        back = ' &nbsp; <a href="#badge-index" title="Back to top">↑</a>' if index else ""
+    for heading, badges, note in sections:
         rows.append(
-            f'<tr><th colspan="4" align="left"><a name="{section_id(heading)}"></a>{heading}{back}</th></tr>'
+            f'<tr><th colspan="4" align="left"><a name="{section_id(heading)}"></a>{heading}</th></tr>'
         )
         if note:
             rows.append(f'<tr><td colspan="4">{note}</td></tr>')
