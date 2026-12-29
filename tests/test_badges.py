@@ -1,6 +1,7 @@
 import io
 import json
 import os
+import re
 import shutil
 import sys
 import unittest
@@ -60,18 +61,63 @@ class CatalogTests(unittest.TestCase):
         return messages.getvalue()
 
     def test_rollover_without_new_artwork(self):
-        dec = render(self.badges, self.epoch)[Path("README.md")]
-        self.assertIn("2024-12.png", dec)
-        self.assertIn("2024-050-days.png", dec)
-        jan = render(self.badges, date(2025, 1, 1))
-        self.assertIn("January 2025", jan[Path("README.md")])
-        self.assertNotIn("2024-12.png", jan[Path("README.md")])
-        self.assertNotIn("2024-050-days.png", jan[Path("README.md")])
-        self.assertIn("Help add this month’s artwork", jan[Path("README.md")])
-        self.assertIn("## Lifetime milestones", jan[Path("README.md")])
-        self.assertIn("0365-days.png", jan[Path("README.md")])
-        self.assertIn("badges/monthly/2024/README.md", jan[Path("README.md")])
+        dec = render(self.badges, self.epoch, self.root)[Path("README.md")]
+        self.assertIn('href="#badge-monthly-2024-12"', dec)
+        self.assertIn('href="#badge-annual-2024-050-days"', dec)
+        jan = render(self.badges, date(2025, 1, 1), self.root)
+        current, archive = jan[Path("README.md")].split("## Archive")
+        self.assertIn("January 2025", current)
+        self.assertIn("Help add this month’s artwork", current)
+        self.assertIn("## Lifetime milestones", current)
+        self.assertIn("0365-days.png", current)
+        for filename in ("2024-12.png", "2024-050-days.png"):
+            self.assertNotIn(filename, current)
+            self.assertIn(filename, archive)
+        self.assertIn("badges/monthly/2024/README.md", archive)
         self.assertNotIn("Current", jan[Path("badges/annual/README.md")])
+
+    def test_directory_has_one_row_per_badge_and_only_available_shortcuts(self):
+        for when in (date(2024, 2, 29), self.epoch, date(2025, 1, 1)):
+            page = render(self.badges, when, self.root)[Path("README.md")]
+            rows = re.findall(r'^\| <a name="([^"]+)"></a>(.+)$', page, re.MULTILINE)
+            self.assertEqual(len(rows), len(self.badges))
+            shortcuts = re.findall(r'<a href="#([^"]+)"><img [^>]*src="([^"]+)"', page)
+            self.assertEqual([a for a, _ in shortcuts], [a for a, row in rows if "✅ Available" in row])
+            for anchor, image in shortcuts:
+                self.assertIn(f'src="{image}"', dict(rows)[anchor])
+            self.assertIn("**50 distinct days** in 2024", page)
+            self.assertIn("**365 distinct days** across all years", page)
+            self.assertIn("**December 2024**", page)
+
+    def test_broken_jump_links_fail_validation(self):
+        pages = render(self.badges, self.epoch, self.root)
+        with redirect_stdout(io.StringIO()):
+            write_pages(pages, self.root)
+        path = Path("README.md")
+        original = pages[path]
+        for target in ("#badge-study-plans-plan", "#lifetime-milestones"):
+            pages[path] = original.replace(target, "#missing")
+            with self.assertRaisesRegex(ValueError, "Broken jump link"):
+                validate_pages(pages, self.root)
+        pages[path] = original + '<a name="badge-study-plans-plan"></a>'
+        with self.assertRaisesRegex(ValueError, "Duplicate anchor"):
+            validate_pages(pages, self.root)
+
+    def test_thumbnail_is_shared_by_index_and_row_but_links_to_original(self):
+        badge = next(b for b in self.badges if b.category == "monthly")
+        path = Path("README.md")
+        original = render(self.badges, self.epoch, self.root)[path]
+        self.assertEqual(original.count(f'src="{badge.png.as_posix()}"'), 2)
+        dest = self.root / badge.thumbnail
+        dest.parent.mkdir(parents=True)
+        shutil.copyfile(next((ROOT / "thumbnails").rglob("*.webp")), dest)
+        pages = render(self.badges, self.epoch, self.root)
+        self.assertEqual(pages[path].count(f'src="{badge.thumbnail.as_posix()}"'), 2)
+        self.assertIn(f'href="{badge.png.as_posix()}"', pages[path])
+        self.assertNotIn(".webp", pages[badge.directory / "README.md"])
+        with redirect_stdout(io.StringIO()):
+            write_pages(pages, self.root)
+        validate_pages(pages, self.root)
 
     def test_monthly_eligibility_and_leap_day(self):
         feb = Badge(Path("badges/monthly/2024"), {"month": 2, "year": 2024})
@@ -90,16 +136,16 @@ class CatalogTests(unittest.TestCase):
             ("2024-03-02", "Available"),
             ("2024-03-03", "Past campaigns"),
         ]:
-            page = render(self.badges, date.fromisoformat(when))[Path("badges/quests/README.md")]
+            page = render(self.badges, date.fromisoformat(when), self.root)[Path("badges/quests/README.md")]
             self.assertIn(f"## {heading}", page)
 
     def test_write_is_idempotent_and_stale_pages_fail(self):
-        pages = render(self.badges, self.epoch)
+        pages = render(self.badges, self.epoch, self.root)
         with redirect_stdout(io.StringIO()):
             write_pages(pages, self.root)
         validate_pages(pages, self.root)
         with redirect_stdout(io.StringIO()) as changes:
-            write_pages(render(self.badges[::-1], self.epoch), self.root)
+            write_pages(render(self.badges[::-1], self.epoch, self.root), self.root)
         self.assertEqual(changes.getvalue(), "")
         (self.root / "README.md").write_text("outdated")
         with self.assertRaisesRegex(ValueError, "generate.py"):
@@ -134,9 +180,10 @@ class CatalogTests(unittest.TestCase):
         )
         badges = load_catalog(self.root)
         validate_assets(badges, self.root)
-        pages = render(badges, date(2025, 1, 1))
-        self.assertIn("2025-01.gif", pages[Path("README.md")])
-        self.assertNotIn("## Lifetime milestones", pages[Path("README.md")])
+        pages = render(badges, date(2025, 1, 1), self.root)
+        self.assertIn('href="#badge-monthly-2025-01"', pages[Path("README.md")])
+        self.assertIn("2025-01.gif", pages[Path("badges/monthly/2025/README.md")])
+        self.assertIn("## Lifetime milestones", pages[Path("README.md")])
         self.assertIn("../2025/README.md", pages[Path("badges/monthly/2024/README.md")])
         with self.assertRaisesRegex(ValueError, "Duplicate ID"):
             self.import_files(*args)
@@ -173,7 +220,7 @@ class CatalogTests(unittest.TestCase):
             self.import_files(*args, "--png", png)
         badges = load_catalog(self.root)
         validate_assets(badges, self.root)
-        pages = render(badges, self.epoch)
+        pages = render(badges, self.epoch, self.root)
         quests = pages[Path("badges/quests/README.md")]
         self.assertIn("The Trip", quests.split("## Past campaigns")[1])
         contests = pages[Path("badges/contests/README.md")]

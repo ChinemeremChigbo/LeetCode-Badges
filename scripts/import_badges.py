@@ -93,7 +93,7 @@ def run(args, root=ROOT):
         if missing:
             print("Months still missing:", ", ".join(map(str, missing)))
     validate_assets(catalog, root, pending)
-    pages = render(catalog, today())
+    pages = render(catalog, today(), root)
     if args.dry_run:
         print("Dry run complete. No files changed.")
         return

@@ -66,6 +66,14 @@ class Badge:
         return self.data["id"]
 
     @property
+    def png(self):
+        return self.directory / f"{self.id}.png"
+
+    @property
+    def thumbnail(self):
+        return Path("thumbnails") / self.category / f"{self.id}.webp"
+
+    @property
     def name(self):
         if "name" in self.data:
             return self.data["name"]

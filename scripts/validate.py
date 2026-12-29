@@ -2,7 +2,6 @@
 import argparse
 import re
 from datetime import date
-from pathlib import Path
 
 from catalog import ROOT, check, load_catalog, today, validate_assets
 from generate import render
@@ -14,8 +13,16 @@ def validate_pages(pages, root=ROOT):
         dest = root / path
         if not dest.is_file() or dest.read_text(encoding="utf-8") != content:
             stale.append(str(path))
+        anchors = re.findall(r'<a name="([^"]+)">', content)
+        check(len(anchors) == len(set(anchors)), f"Duplicate anchor in {path}")
+        targets = set(anchors)
+        for heading in re.findall(r"^#{1,6} (.+)$", content, re.MULTILINE):
+            targets.add(re.sub(r"[^a-z0-9 -]", "", heading.lower()).replace(" ", "-"))
         for link in re.findall(r'(?:href="|src="|\]\()([^")]+)', content):
             if link.startswith(("https://", "http://")):
+                continue
+            if link.startswith("#"):
+                check(link[1:] in targets, f"Broken jump link in {path}: {link}")
                 continue
             target = (dest.parent / link).resolve()
             check(

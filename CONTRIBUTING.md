@@ -63,12 +63,16 @@ python3 scripts/check_missing.py
 
 Review the artwork and the generated pages. Include the metadata, images and changed READMEs in the same pull request. Edit the templates in `scripts/generate.py` for layout changes. Generated READMEs will be overwritten.
 
+The main README shows a clickable index of available badges and a row for every badge, including archived ones. Links to individual rows use the category and ID so they keep working when a badge leaves the index. The category galleries retain the full PNG and GIF links.
+
+New badges use the original PNG until GitHub Actions builds a smaller WebP preview. To refresh previews locally, install `cwebp` (the `webp` package), run `python3 scripts/thumbnails.py`, then run the generator. The original images stay untouched. This step is optional for contributors.
+
 Generation, validation and reminder checks accept `--date YYYY-MM-DD` to simulate a rollover. Run the generator again without that option to restore today’s pages.
 
 ## Repository automation
 
 - Pull requests run the tests and validate metadata, image names, file signatures, duplicate files, internal links and generated pages.
-- On changes to the catalog or scripts on `main`, and daily at 00:17 UTC, the generator commits changed READMEs only. The workflow needs permission to push to `main`. It never force-pushes.
+- On changes to the catalog or scripts on `main`, the generator refreshes the thumbnails and READMEs. The daily run at 00:17 UTC updates the READMEs only. The workflow commits changed files and needs permission to push to `main`. It never force-pushes.
 - Daily at 06:43 UTC, the reminder workflow checks for missing months, next year’s artwork in December, historical milestones at 50, 100, 200 and 300 days, and unverified entries. It opens review issues for new gaps. A reminder is a prompt to check the facts. It does not add a badge. Keep the hidden issue marker when editing a reminder so closing it prevents repeat reports.
 - Running `check_missing.py` locally only prints findings. The workflow uses `--create-issues` with the GitHub CLI, `GITHUB_REPOSITORY` and the workflow token. No LeetCode credentials are needed.
 
