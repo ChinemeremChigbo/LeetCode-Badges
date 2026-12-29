@@ -1,0 +1,110 @@
+[
+  {
+    "id": "2021-01",
+    "year": 2021,
+    "month": 1,
+    "original": {
+      "png": "dcc-2021-1.png",
+      "gif": "2021-01.gif"
+    }
+  },
+  {
+    "id": "2021-02",
+    "year": 2021,
+    "month": 2,
+    "original": {
+      "png": "dcc-2021-2.png",
+      "gif": "2021-02.gif"
+    }
+  },
+  {
+    "id": "2021-03",
+    "year": 2021,
+    "month": 3,
+    "original": {
+      "png": "dcc-2021-3.png",
+      "gif": "2021-03.gif"
+    }
+  },
+  {
+    "id": "2021-04",
+    "year": 2021,
+    "month": 4,
+    "original": {
+      "png": "dcc-2021-4.png",
+      "gif": "2021-04.gif"
+    }
+  },
+  {
+    "id": "2021-05",
+    "year": 2021,
+    "month": 5,
+    "original": {
+      "png": "dcc-2021-5.png",
+      "gif": "2021-05.gif"
+    }
+  },
+  {
+    "id": "2021-06",
+    "year": 2021,
+    "month": 6,
+    "original": {
+      "png": "dcc-2021-6.png",
+      "gif": "2021-06.gif"
+    }
+  },
+  {
+    "id": "2021-07",
+    "year": 2021,
+    "month": 7,
+    "original": {
+      "png": "dcc-2021-7.png",
+      "gif": "2021-07.gif"
+    }
+  },
+  {
+    "id": "2021-08",
+    "year": 2021,
+    "month": 8,
+    "original": {
+      "png": "dcc-2021-8.png",
+      "gif": "2021-08.gif"
+    }
+  },
+  {
+    "id": "2021-09",
+    "year": 2021,
+    "month": 9,
+    "original": {
+      "png": "dcc-2021-9.png",
+      "gif": "2021-09.gif"
+    }
+  },
+  {
+    "id": "2021-10",
+    "year": 2021,
+    "month": 10,
+    "original": {
+      "png": "dcc-2021-10.png",
+      "gif": "2021-10.gif"
+    }
+  },
+  {
+    "id": "2021-11",
+    "year": 2021,
+    "month": 11,
+    "original": {
+      "png": "dcc-2021-11.png",
+      "gif": "2021-11.gif"
+    }
+  },
+  {
+    "id": "2021-12",
+    "year": 2021,
+    "month": 12,
+    "original": {
+      "png": "dcc-2021-12.png",
+      "gif": "2021-12.gif"
+    }
+  }
+]

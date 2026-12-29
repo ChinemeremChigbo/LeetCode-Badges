@@ -1,0 +1,29 @@
+[
+  {
+    "id": "2026-050-days",
+    "year": 2026,
+    "days": 50,
+    "original": {
+      "png": "2026-50-lg.png",
+      "gif": "2026-50-lg.gif"
+    }
+  },
+  {
+    "id": "2026-100-days",
+    "year": 2026,
+    "days": 100,
+    "original": {
+      "png": "2026-100-lg.png",
+      "gif": "2026-100-lg.gif"
+    }
+  },
+  {
+    "id": "2026-200-days",
+    "year": 2026,
+    "days": 200,
+    "original": {
+      "png": "200_1080_1080.png",
+      "gif": "2026_200.gif"
+    }
+  }
+]

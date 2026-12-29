@@ -1,0 +1,30 @@
+[
+  {
+    "id": "2023-050-days",
+    "year": 2023,
+    "days": 50,
+    "original": {
+      "png": "lg50.png",
+      "gif": "2023-50.gif"
+    }
+  },
+  {
+    "id": "2023-100-days",
+    "year": 2023,
+    "days": 100,
+    "original": {
+      "png": "lg100.png",
+      "gif": "2023-100.gif"
+    }
+  },
+  {
+    "id": "2023-300-days",
+    "year": 2023,
+    "days": 300,
+    "original": {
+      "png": "lg2023.png",
+      "gif": "2023.gif"
+    },
+    "name": "Annual Badge 2023"
+  }
+]

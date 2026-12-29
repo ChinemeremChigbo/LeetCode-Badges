@@ -1,0 +1,110 @@
+[
+  {
+    "id": "2023-01",
+    "year": 2023,
+    "month": 1,
+    "original": {
+      "png": "dcc-2023-1.png",
+      "gif": "2023-01.gif"
+    }
+  },
+  {
+    "id": "2023-02",
+    "year": 2023,
+    "month": 2,
+    "original": {
+      "png": "dcc-2023-2.png",
+      "gif": "2023-02.gif"
+    }
+  },
+  {
+    "id": "2023-03",
+    "year": 2023,
+    "month": 3,
+    "original": {
+      "png": "dcc-2023-3.png",
+      "gif": "2023-03.gif"
+    }
+  },
+  {
+    "id": "2023-04",
+    "year": 2023,
+    "month": 4,
+    "original": {
+      "png": "dcc-2023-4.png",
+      "gif": "2023-04.gif"
+    }
+  },
+  {
+    "id": "2023-05",
+    "year": 2023,
+    "month": 5,
+    "original": {
+      "png": "dcc-2023-5.png",
+      "gif": "2023-05.gif"
+    }
+  },
+  {
+    "id": "2023-06",
+    "year": 2023,
+    "month": 6,
+    "original": {
+      "png": "dcc-2023-6.png",
+      "gif": "2023-06.gif"
+    }
+  },
+  {
+    "id": "2023-07",
+    "year": 2023,
+    "month": 7,
+    "original": {
+      "png": "dcc-2023-7.png",
+      "gif": "2023-07.gif"
+    }
+  },
+  {
+    "id": "2023-08",
+    "year": 2023,
+    "month": 8,
+    "original": {
+      "png": "dcc-2023-8.png",
+      "gif": "2023-08.gif"
+    }
+  },
+  {
+    "id": "2023-09",
+    "year": 2023,
+    "month": 9,
+    "original": {
+      "png": "dcc-2023-9.png",
+      "gif": "2023-09.gif"
+    }
+  },
+  {
+    "id": "2023-10",
+    "year": 2023,
+    "month": 10,
+    "original": {
+      "png": "dcc-2023-10.png",
+      "gif": "2023-10.gif"
+    }
+  },
+  {
+    "id": "2023-11",
+    "year": 2023,
+    "month": 11,
+    "original": {
+      "png": "dcc-2023-11.png",
+      "gif": "2023-11.gif"
+    }
+  },
+  {
+    "id": "2023-12",
+    "year": 2023,
+    "month": 12,
+    "original": {
+      "png": "dcc-2023-12.png",
+      "gif": "2023-12.gif"
+    }
+  }
+]

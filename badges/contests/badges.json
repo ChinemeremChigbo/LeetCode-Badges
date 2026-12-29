@@ -1,0 +1,24 @@
+[
+  {
+    "id": "guardian",
+    "name": "Guardian",
+    "requirement": "Be in the top 5% of contest-rated users (rating ≥ 1600) by overall contest rating",
+    "status": "available",
+    "original": {
+      "png": "guardian.png",
+      "gif": "Guardian.gif"
+    },
+    "rank": 2
+  },
+  {
+    "id": "knight",
+    "name": "Knight",
+    "requirement": "Be in the top 25% of contest-rated users (rating ≥ 1600) by overall contest rating",
+    "status": "available",
+    "original": {
+      "png": "knight.png",
+      "gif": "Knight.gif"
+    },
+    "rank": 1
+  }
+]

@@ -1,0 +1,39 @@
+name: Missing badge
+description: Suggest a LeetCode.com badge or a different version of its artwork.
+title: "[Missing badge] "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Badge name
+      placeholder: 100 Days Badge 2026
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Collection
+      options:
+        - Monthly challenges
+        - Annual milestones
+        - Lifetime milestones
+        - Study plans
+        - Quests
+        - Contest rankings
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: requirements
+    attributes:
+      label: How to earn it
+      description: Include any requirements and known start and end dates.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source and artwork
+      description: Link to a public source or attach a screenshot. Include the original PNG and GIF when available. Remove any private information.
+    validations:
+      required: true

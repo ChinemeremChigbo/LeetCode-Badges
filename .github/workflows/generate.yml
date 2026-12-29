@@ -1,0 +1,42 @@
+name: Generate galleries
+
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'badges/**'
+      - 'scripts/**'
+      - '.github/workflows/generate.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-galleries
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Generate and verify the galleries
+        run: |
+          python3 scripts/generate.py
+          python3 scripts/validate.py
+      - name: Commit changed pages
+        run: |
+          git add -- README.md ':(glob)badges/**/README.md'
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh badge galleries"
+          git push origin HEAD:main

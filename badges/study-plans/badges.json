@@ -1,0 +1,299 @@
+[
+  {
+    "id": "30-days-of-javascript",
+    "name": "30 Days of JavaScript",
+    "status": "available",
+    "original": {
+      "png": "静态图.png",
+      "gif": "JS30_GIF.gif"
+    }
+  },
+  {
+    "id": "30-days-of-pandas",
+    "name": "30 Days of Pandas",
+    "status": "available",
+    "original": {
+      "png": "Pandas_icon.png",
+      "gif": "Pandas.gif"
+    }
+  },
+  {
+    "id": "advanced-sql-50",
+    "name": "Advanced SQL 50",
+    "status": "available",
+    "original": {
+      "png": "Premium_SQL_50.png",
+      "gif": "Premium_SQL_50.gif"
+    }
+  },
+  {
+    "id": "algorithm-i",
+    "name": "Algorithm I",
+    "status": "retired",
+    "original": {
+      "png": "algorithm_I.png"
+    }
+  },
+  {
+    "id": "algorithm-ii",
+    "name": "Algorithm II",
+    "status": "retired",
+    "original": {
+      "png": "algorithm_II.png"
+    }
+  },
+  {
+    "id": "algorithm-iii",
+    "name": "Algorithm III",
+    "status": "retired",
+    "original": {
+      "png": "Algorithm_III_Badge.png"
+    }
+  },
+  {
+    "id": "binary-search",
+    "name": "Binary Search",
+    "status": "available",
+    "original": {
+      "png": "Binary_Search.png",
+      "gif": "Binary_Search.gif"
+    }
+  },
+  {
+    "id": "binary-search-i",
+    "name": "Binary Search I",
+    "status": "retired",
+    "original": {
+      "png": "二分查找_入门.png",
+      "gif": "二分查找_入门.gif"
+    }
+  },
+  {
+    "id": "binary-search-ii",
+    "name": "Binary Search II",
+    "status": "retired",
+    "original": {
+      "png": "二分查找_基础.png",
+      "gif": "二分查找_基础.gif"
+    }
+  },
+  {
+    "id": "binary-search-iii",
+    "name": "Binary Search III",
+    "status": "retired",
+    "original": {
+      "png": "二分查找_会员进阶.png",
+      "gif": "二分查找_会员进阶.gif"
+    }
+  },
+  {
+    "id": "data-structure-i",
+    "name": "Data Structure I",
+    "status": "retired",
+    "original": {
+      "png": "DS_I.png"
+    }
+  },
+  {
+    "id": "data-structure-ii",
+    "name": "Data Structure II",
+    "status": "retired",
+    "original": {
+      "png": "DS_II.png"
+    }
+  },
+  {
+    "id": "dp-i",
+    "name": "DP I",
+    "status": "retired",
+    "plan": "Dynamic Programming I",
+    "original": {
+      "png": "DP_I.png"
+    }
+  },
+  {
+    "id": "dp-ii",
+    "name": "DP II",
+    "status": "retired",
+    "plan": "Dynamic Programming II",
+    "original": {
+      "png": "DP_II.png"
+    }
+  },
+  {
+    "id": "ds-iii",
+    "name": "DS III",
+    "status": "retired",
+    "original": {
+      "png": "DSIII.png"
+    }
+  },
+  {
+    "id": "dynamic-programming",
+    "name": "Dynamic Programming",
+    "status": "available",
+    "original": {
+      "png": "Dynamic_Programming.png",
+      "gif": "Dynamic_Programming-.gif"
+    }
+  },
+  {
+    "id": "dynamic-programming-grandmaster",
+    "name": "Dynamic Programming Grandmaster",
+    "status": "available",
+    "original": {
+      "png": "Dynamic_Programming_Grandmaster.png",
+      "gif": "Dynamic_Programming_Grandmaster.gif"
+    }
+  },
+  {
+    "id": "graph-theory",
+    "name": "Graph Theory",
+    "status": "available",
+    "original": {
+      "png": "Graph_Theory.png",
+      "gif": "Graph_Theory.gif"
+    }
+  },
+  {
+    "id": "graph-theory-i",
+    "name": "Graph Theory I",
+    "status": "retired",
+    "original": {
+      "png": "图论.png",
+      "gif": "图论-optimize.gif"
+    }
+  },
+  {
+    "id": "graph-theory-ii",
+    "name": "Graph Theory II",
+    "status": "retired",
+    "original": {
+      "png": "图论-会员进阶.png",
+      "gif": "图论_会员进阶.gif"
+    }
+  },
+  {
+    "id": "introduction-to-pandas",
+    "name": "Introduction to Pandas",
+    "status": "available",
+    "original": {
+      "png": "Introduction_to_Pandas_Badge.png",
+      "gif": "Introduction_to_Pandas.gif"
+    }
+  },
+  {
+    "id": "leetcode-75",
+    "name": "LeetCode 75",
+    "status": "available",
+    "original": {
+      "png": "LeetCode_75.png",
+      "gif": "LeetCode_75.gif"
+    },
+    "variants": [
+      {
+        "file": "leetcode-75-hexagon.gif",
+        "original": "LC-75.gif",
+        "label": "Hex GIF"
+      }
+    ]
+  },
+  {
+    "id": "level-1",
+    "name": "Level 1",
+    "status": "retired",
+    "original": {
+      "png": "入门.png",
+      "gif": "入门.gif"
+    }
+  },
+  {
+    "id": "level-2",
+    "name": "Level 2",
+    "status": "retired",
+    "original": {
+      "png": "基础.png"
+    }
+  },
+  {
+    "id": "level-3",
+    "name": "Level 3",
+    "status": "retired",
+    "original": {
+      "png": "会员.png",
+      "gif": "会员.gif"
+    }
+  },
+  {
+    "id": "premium-algo-100",
+    "name": "Premium Algo 100",
+    "status": "available",
+    "original": {
+      "png": "Premium_Algo_100.png",
+      "gif": "Premium_Algo_100.gif"
+    }
+  },
+  {
+    "id": "programming-skills",
+    "name": "Programming Skills",
+    "status": "available",
+    "original": {
+      "png": "Programming_Skills.png",
+      "gif": "Programming_Skills.gif"
+    }
+  },
+  {
+    "id": "programming-skills-i",
+    "name": "Programming Skills I",
+    "status": "retired",
+    "original": {
+      "png": "编程能力_入门.png",
+      "gif": "编程能力_入门.gif"
+    }
+  },
+  {
+    "id": "programming-skills-ii",
+    "name": "Programming Skills II",
+    "status": "retired",
+    "original": {
+      "png": "编程能力_基础.png",
+      "gif": "编程能力_基础.gif"
+    }
+  },
+  {
+    "id": "sql-50",
+    "name": "SQL 50",
+    "status": "available",
+    "original": {
+      "png": "Top_SQL_50.png",
+      "gif": "Top_SQL_50.gif"
+    }
+  },
+  {
+    "id": "sql-i",
+    "name": "SQL I",
+    "status": "retired",
+    "original": {
+      "png": "SQLI.png",
+      "gif": "SQLI.gif"
+    }
+  },
+  {
+    "id": "top-100-liked",
+    "name": "Top 100 Liked",
+    "status": "available",
+    "original": {
+      "png": "Top_100_Liked.png",
+      "gif": "Top_100_Liked.gif"
+    }
+  },
+  {
+    "id": "top-interview-150",
+    "name": "Top Interview 150",
+    "status": "available",
+    "original": {
+      "png": "Top_Interview_150.png",
+      "gif": "Top_Interview_150.gif"
+    }
+  }
+]

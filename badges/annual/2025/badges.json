@@ -1,0 +1,39 @@
+[
+  {
+    "id": "2025-050-days",
+    "year": 2025,
+    "days": 50,
+    "original": {
+      "png": "lg2550.png",
+      "gif": "2550.gif"
+    }
+  },
+  {
+    "id": "2025-100-days",
+    "year": 2025,
+    "days": 100,
+    "original": {
+      "png": "lg25100.png",
+      "gif": "25100.gif"
+    }
+  },
+  {
+    "id": "2025-200-days",
+    "year": 2025,
+    "days": 200,
+    "original": {
+      "png": "lg200.png",
+      "gif": "200.gif"
+    }
+  },
+  {
+    "id": "2025-300-days",
+    "year": 2025,
+    "days": 300,
+    "original": {
+      "png": "2025_lg.png",
+      "gif": "2025.gif"
+    },
+    "name": "Annual Badge 2025"
+  }
+]

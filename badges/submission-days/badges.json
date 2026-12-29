@@ -1,0 +1,34 @@
+[
+  {
+    "id": "0365-days",
+    "days": 365,
+    "original": {
+      "png": "365.png",
+      "gif": "365.gif"
+    }
+  },
+  {
+    "id": "0500-days",
+    "days": 500,
+    "original": {
+      "png": "500.png",
+      "gif": "500.gif"
+    }
+  },
+  {
+    "id": "1000-days",
+    "days": 1000,
+    "original": {
+      "png": "1k.png",
+      "gif": "1k.gif"
+    }
+  },
+  {
+    "id": "2000-days",
+    "days": 2000,
+    "original": {
+      "png": "2k.png",
+      "gif": "2k.gif"
+    }
+  }
+]

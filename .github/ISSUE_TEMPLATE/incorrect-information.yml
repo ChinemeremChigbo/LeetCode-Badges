@@ -1,0 +1,22 @@
+name: Incorrect badge information
+description: Report an incorrect requirement, status, image or link.
+title: "[Correction] "
+body:
+  - type: input
+    id: badge
+    attributes:
+      label: Badge name or gallery link
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should change?
+      description: Describe the current entry and the correction you suggest.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Share a public source or screenshot if possible. Remove any private information.

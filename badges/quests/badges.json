@@ -1,0 +1,52 @@
+[
+  {
+    "id": "2026-offer-expedition",
+    "name": "2026 Offer Expedition Badge",
+    "quest": "2026 Offer Expedition",
+    "status": "ended",
+    "original": {
+      "png": "Quest_Offer_Expedition_2026.png",
+      "gif": "Quest_Offer_Expedition_2026.gif"
+    }
+  },
+  {
+    "id": "algorithm-deconstructor",
+    "name": "Algorithm Deconstructor",
+    "quest": "Data Structures and Algorithms",
+    "status": "available",
+    "original": {
+      "png": "Quest_Algorithm_Large.png",
+      "gif": "Quest_Algorithm.gif"
+    }
+  },
+  {
+    "id": "architecture-builder",
+    "name": "Architecture Builder",
+    "quest": "System & Software Design",
+    "status": "available",
+    "original": {
+      "png": "Quest_Architecture_Large.png",
+      "gif": "Quest_architecture.gif"
+    }
+  },
+  {
+    "id": "data-navigator",
+    "name": "Data Navigator",
+    "quest": "Database",
+    "status": "available",
+    "original": {
+      "png": "Quest_Data_Large.png",
+      "gif": "Quest_data.gif"
+    }
+  },
+  {
+    "id": "mathematical-insight",
+    "name": "Mathematical Insight",
+    "quest": "Maths",
+    "status": "available",
+    "original": {
+      "png": "Quest_Math_Large.png",
+      "gif": "Quest_Math.gif"
+    }
+  }
+]
