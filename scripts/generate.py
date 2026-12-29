@@ -107,10 +107,10 @@ def badge_index(badges, root):
     for b in badges:
         title = escape(b.name).replace('"', "&quot;")
         links.append(
-            f'<a href="#{badge_anchor(b)}"><img width="66" alt="{title}" title="{title}" '
+            f'<a href="#{badge_anchor(b)}"><img width="47" alt="{title}" title="{title}" '
             f'src="{preview(b, root)}"></a>'
         )
-    per_row = 10
+    per_row = 14
     rows = ["\n".join(links[i : i + per_row]) for i in range(0, len(links), per_row)]
     return "<p>\n" + "<br>\n".join(rows) + "\n</p>"
 
@@ -160,7 +160,7 @@ def directory_table(sections, when, root):
         if note:
             rows.append(f'<tr><td colspan="4">{note}</td></tr>')
         for b in badges:
-            image = linked_image(b, Path("README.md"), 96, preview(b, root))
+            image = linked_image(b, Path("README.md"), 120, preview(b, root))
             status = STATUS_LABELS[b.status(when)]
             rows.append(
                 f'<tr><td align="center"><a name="{badge_anchor(b)}"></a>{image}</td>'
