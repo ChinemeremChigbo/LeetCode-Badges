@@ -12,7 +12,7 @@ def build(badges, root=ROOT):
     for badge in badges:
         source = root / badge.png
         dest = root / badge.thumbnail
-        # Render at twice the table width for high-density screens. Never enlarge a small original.
+        # Cap previews at 156 pixels without enlarging smaller originals.
         with source.open("rb") as image:
             image.seek(16)
             width = min(156, struct.unpack(">I", image.read(4))[0])
