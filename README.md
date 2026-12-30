@@ -11,6 +11,7 @@
 <a href="#badge-annual-2026-050-days"><img width="47" alt="50 Days Badge 2026" title="50 Days Badge 2026" src="thumbnails/annual/2026-050-days.webp"></a>
 <a href="#badge-annual-2026-100-days"><img width="47" alt="100 Days Badge 2026" title="100 Days Badge 2026" src="thumbnails/annual/2026-100-days.webp"></a>
 <a href="#badge-annual-2026-200-days"><img width="47" alt="200 Days Badge 2026" title="200 Days Badge 2026" src="thumbnails/annual/2026-200-days.webp"></a>
+<a href="#badge-annual-2026-300-days"><img width="47" alt="Annual Badge 2026" title="Annual Badge 2026" src="thumbnails/annual/2026-300-days.webp"></a>
 <a href="#badge-submission-days-0365-days"><img width="47" alt="365 Days Badge" title="365 Days Badge" src="thumbnails/submission-days/0365-days.webp"></a>
 <a href="#badge-submission-days-0500-days"><img width="47" alt="500 Days Badge" title="500 Days Badge" src="thumbnails/submission-days/0500-days.webp"></a>
 <a href="#badge-submission-days-1000-days"><img width="47" alt="1,000 Days Badge" title="1,000 Days Badge" src="thumbnails/submission-days/1000-days.webp"></a>
@@ -19,8 +20,8 @@
 <a href="#badge-contests-guardian"><img width="47" alt="Guardian" title="Guardian" src="thumbnails/contests/guardian.webp"></a>
 <a href="#badge-quests-algorithm-deconstructor"><img width="47" alt="Algorithm Deconstructor" title="Algorithm Deconstructor" src="thumbnails/quests/algorithm-deconstructor.webp"></a>
 <a href="#badge-quests-architecture-builder"><img width="47" alt="Architecture Builder" title="Architecture Builder" src="thumbnails/quests/architecture-builder.webp"></a>
-<a href="#badge-quests-data-navigator"><img width="47" alt="Data Navigator" title="Data Navigator" src="thumbnails/quests/data-navigator.webp"></a>
-<a href="#badge-quests-mathematical-insight"><img width="47" alt="Mathematical Insight" title="Mathematical Insight" src="thumbnails/quests/mathematical-insight.webp"></a><br>
+<a href="#badge-quests-data-navigator"><img width="47" alt="Data Navigator" title="Data Navigator" src="thumbnails/quests/data-navigator.webp"></a><br>
+<a href="#badge-quests-mathematical-insight"><img width="47" alt="Mathematical Insight" title="Mathematical Insight" src="thumbnails/quests/mathematical-insight.webp"></a>
 <a href="#badge-study-plans-30-days-of-javascript"><img width="47" alt="30 Days of JavaScript" title="30 Days of JavaScript" src="thumbnails/study-plans/30-days-of-javascript.webp"></a>
 <a href="#badge-study-plans-30-days-of-pandas"><img width="47" alt="30 Days of Pandas" title="30 Days of Pandas" src="thumbnails/study-plans/30-days-of-pandas.webp"></a>
 <a href="#badge-study-plans-advanced-sql-50"><img width="47" alt="Advanced SQL 50" title="Advanced SQL 50" src="thumbnails/study-plans/advanced-sql-50.webp"></a>
@@ -33,7 +34,7 @@
 <a href="#badge-study-plans-premium-algo-100"><img width="47" alt="Premium Algo 100" title="Premium Algo 100" src="thumbnails/study-plans/premium-algo-100.webp"></a>
 <a href="#badge-study-plans-programming-skills"><img width="47" alt="Programming Skills" title="Programming Skills" src="thumbnails/study-plans/programming-skills.webp"></a>
 <a href="#badge-study-plans-sql-50"><img width="47" alt="SQL 50" title="SQL 50" src="thumbnails/study-plans/sql-50.webp"></a>
-<a href="#badge-study-plans-top-100-liked"><img width="47" alt="Top 100 Liked" title="Top 100 Liked" src="thumbnails/study-plans/top-100-liked.webp"></a>
+<a href="#badge-study-plans-top-100-liked"><img width="47" alt="Top 100 Liked" title="Top 100 Liked" src="thumbnails/study-plans/top-100-liked.webp"></a><br>
 <a href="#badge-study-plans-top-interview-150"><img width="47" alt="Top Interview 150" title="Top Interview 150" src="thumbnails/study-plans/top-interview-150.webp"></a>
 </p>
 
@@ -47,6 +48,7 @@
 <tr><td align="center"><a name="badge-annual-2026-050-days"></a><a href="badges/annual/2026/2026-050-days.png"><img src="thumbnails/annual/2026-050-days.webp" width="120" alt="50 Days Badge 2026"></a></td><td><strong>50 Days Badge 2026</strong></td><td>Submit code on <strong>50 distinct days</strong> in 2026.</td><td>✅&nbsp;Available</td></tr>
 <tr><td align="center"><a name="badge-annual-2026-100-days"></a><a href="badges/annual/2026/2026-100-days.png"><img src="thumbnails/annual/2026-100-days.webp" width="120" alt="100 Days Badge 2026"></a></td><td><strong>100 Days Badge 2026</strong></td><td>Submit code on <strong>100 distinct days</strong> in 2026.</td><td>✅&nbsp;Available</td></tr>
 <tr><td align="center"><a name="badge-annual-2026-200-days"></a><a href="badges/annual/2026/2026-200-days.png"><img src="thumbnails/annual/2026-200-days.webp" width="120" alt="200 Days Badge 2026"></a></td><td><strong>200 Days Badge 2026</strong></td><td>Submit code on <strong>200 distinct days</strong> in 2026.</td><td>✅&nbsp;Available</td></tr>
+<tr><td align="center"><a name="badge-annual-2026-300-days"></a><a href="badges/annual/2026/2026-300-days.png"><img src="thumbnails/annual/2026-300-days.webp" width="120" alt="Annual Badge 2026"></a></td><td><strong>Annual Badge 2026</strong></td><td>Submit code on <strong>300 distinct days</strong> in 2026.</td><td>✅&nbsp;Available</td></tr>
 <tr><th colspan="4" align="left"><a name="lifetime-milestones"></a>Lifetime milestones</th></tr>
 <tr><td align="center"><a name="badge-submission-days-0365-days"></a><a href="badges/submission-days/0365-days.png"><img src="thumbnails/submission-days/0365-days.webp" width="120" alt="365 Days Badge"></a></td><td><strong>365 Days Badge</strong></td><td>Submit code on <strong>365 distinct days</strong> across all years.</td><td>✅&nbsp;Available</td></tr>
 <tr><td align="center"><a name="badge-submission-days-0500-days"></a><a href="badges/submission-days/0500-days.png"><img src="thumbnails/submission-days/0500-days.webp" width="120" alt="500 Days Badge"></a></td><td><strong>500 Days Badge</strong></td><td>Submit code on <strong>500 distinct days</strong> across all years.</td><td>✅&nbsp;Available</td></tr>

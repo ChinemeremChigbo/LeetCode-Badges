@@ -25,5 +25,19 @@
       "png": "200_1080_1080.png",
       "gif": "2026_200.gif"
     }
+  },
+  {
+    "id": "2026-300-days",
+    "name": "Annual Badge 2026",
+    "year": 2026,
+    "days": 300,
+    "original": {
+      "png": "2026_1080_1080.png",
+      "gif": "2026.gif"
+    },
+    "sources": {
+      "png": "https://assets.leetcode.com/static_assets/others/2026_1080_1080.png",
+      "gif": "https://assets.leetcode.com/static_assets/others/2026.gif"
+    }
   }
 ]

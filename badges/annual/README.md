@@ -13,6 +13,7 @@ Each badge counts distinct days with a submission during one calendar year. The 
 <td align="center"><a href="2026/2026-050-days.png"><img src="2026/2026-050-days.png" width="120" alt="50 Days Badge 2026"></a><br><strong>50 days</strong><br><a href="2026/2026-050-days.png">PNG</a> · <a href="2026/2026-050-days.gif">GIF</a></td>
 <td align="center"><a href="2026/2026-100-days.png"><img src="2026/2026-100-days.png" width="120" alt="100 Days Badge 2026"></a><br><strong>100 days</strong><br><a href="2026/2026-100-days.png">PNG</a> · <a href="2026/2026-100-days.gif">GIF</a></td>
 <td align="center"><a href="2026/2026-200-days.png"><img src="2026/2026-200-days.png" width="120" alt="200 Days Badge 2026"></a><br><strong>200 days</strong><br><a href="2026/2026-200-days.png">PNG</a> · <a href="2026/2026-200-days.gif">GIF</a></td>
+<td align="center"><a href="2026/2026-300-days.png"><img src="2026/2026-300-days.png" width="120" alt="Annual Badge 2026"></a><br><strong>300 days</strong><br><a href="2026/2026-300-days.png">PNG</a> · <a href="2026/2026-300-days.gif">GIF</a></td>
 </tr>
 </table>
 
