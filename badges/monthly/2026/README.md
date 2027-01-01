@@ -8,8 +8,6 @@
 
 Complete every non-premium daily challenge in a month to earn its badge. Challenge dates follow UTC.
 
-Missed a challenge earlier this year? You may still qualify with [Time Travel Tickets](https://support.leetcode.com/hc/en-us/articles/14677342930835-What-Are-Time-Travel-Tickets).
-
 <table>
 <tr>
 <td align="center"><a href="2026-01.png"><img src="2026-01.png" width="136" alt="January 2026 Badge"></a><br><strong>January</strong><br><a href="2026-01.png">PNG</a> · <a href="2026-01.gif">GIF</a></td>
@@ -27,6 +25,6 @@ Missed a challenge earlier this year? You may still qualify with [Time Travel Ti
 <td align="center"><a href="2026-09.png"><img src="2026-09.png" width="136" alt="September 2026 Badge"></a><br><strong>September</strong><br><a href="2026-09.png">PNG</a> · <a href="2026-09.gif">GIF</a></td>
 <td align="center"><a href="2026-10.png"><img src="2026-10.png" width="136" alt="October 2026 Badge"></a><br><strong>October</strong><br><a href="2026-10.png">PNG</a> · <a href="2026-10.gif">GIF</a></td>
 <td align="center"><a href="2026-11.png"><img src="2026-11.png" width="136" alt="November 2026 Badge"></a><br><strong>November</strong><br><a href="2026-11.png">PNG</a> · <a href="2026-11.gif">GIF</a></td>
-<td align="center"><a href="2026-12.png"><img src="2026-12.png" width="136" alt="December 2026 Badge"></a><br><strong>December · Current</strong><br><a href="2026-12.png">PNG</a> · <a href="2026-12.gif">GIF</a></td>
+<td align="center"><a href="2026-12.png"><img src="2026-12.png" width="136" alt="December 2026 Badge"></a><br><strong>December</strong><br><a href="2026-12.png">PNG</a> · <a href="2026-12.gif">GIF</a></td>
 </tr>
 </table>

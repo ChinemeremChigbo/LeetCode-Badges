@@ -6,7 +6,7 @@
 
 Each badge counts distinct days with a submission during one calendar year. The count resets on January 1.
 
-## 2026 · Current
+## 2026
 
 <table>
 <tr>
